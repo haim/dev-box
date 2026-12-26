@@ -1,0 +1,11 @@
+{
+  "name": "dev-box",
+  "build": { "dockerfile": "Dockerfile" },
+  "workspaceMount": "source=dev-box-work,target=/work,type=volume",
+  "workspaceFolder": "/work",
+  "mounts": ["source=dev-box-mise,target=/mise,type=volume"],
+  "remoteUser": "dev",
+  "updateRemoteUserUID": false,
+  "shutdownAction": "none",
+  "runArgs": ["--init", "--memory=8g"]
+}
